@@ -1,0 +1,30 @@
+{
+  "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\contracts\\Coffre.sol": {
+    "jobHash": "solc-0_8_28-386a03db4ec0a8d33c7007303a32680a838eab22",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts\\contracts\\Coffre.sol\\Coffre.json"
+    ],
+    "buildInfoPath": "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts\\build-info\\solc-0_8_28-386a03db4ec0a8d33c7007303a32680a838eab22.json",
+    "buildInfoOutputPath": "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts\\build-info\\solc-0_8_28-386a03db4ec0a8d33c7007303a32680a838eab22.output.json",
+    "typeFilePath": "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts\\contracts\\Coffre.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\contracts\\MonJeton.sol": {
+    "jobHash": "solc-0_8_28-c475d6697634ef7a6a921a1ec2303c1dea809aea",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts\\contracts\\MonJeton.sol\\MonJeton.json"
+    ],
+    "buildInfoPath": "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts\\build-info\\solc-0_8_28-c475d6697634ef7a6a921a1ec2303c1dea809aea.json",
+    "buildInfoOutputPath": "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts\\build-info\\solc-0_8_28-c475d6697634ef7a6a921a1ec2303c1dea809aea.output.json",
+    "typeFilePath": "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts\\contracts\\MonJeton.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "C:\\Users\\Smari\\Desktop\\blockchain\\tp7\\artifacts",
+    "emitsTypeDeclarations": true
+  }
+}
